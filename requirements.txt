@@ -1,0 +1,9 @@
+apache-beam[gcp]
+openai
+pypdf
+tiktoken
+sqlalchemy
+pg8000
+google-cloud-alloydb-connector
+python-dotenv
+numpy
